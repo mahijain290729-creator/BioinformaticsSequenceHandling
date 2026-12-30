@@ -1,0 +1,23 @@
+
+                                Output
+NC_001422.1 Escherichia phage phiX174, complete genome
+Length: 5386
+AT content: 55.24 %
+GC content: 44.76 %
+Composition: {'G': 1254, 'A': 1291, 'T': 1684, 'C': 1157}
+
+
+NM_001042576.2 Homo sapiens ribosome binding protein 1 (RRBP1), transcript variant 1, mRNA
+Length: 3750
+AT content: 40.64 %
+GC content: 59.36 %
+Composition: {'A': 963, 'G': 1204, 'T': 561, 'C': 1022}
+
+
+NC_012920.1 Homo sapiens mitochondrion, complete genome
+Length: 16569
+AT content: 55.63 %
+GC content: 44.36 %
+Composition: {'G': 2169, 'A': 5124, 'T': 4094, 'C': 5181, 'N': 1}
+
+
